@@ -1,0 +1,124 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(120deg, rgb(90, 33, 33), rgb(97, 55, 97));
+}
+
+.box {
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+    opacity: 85%;
+}
+
+.active {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px;
+    width: 330px;
+    height: 480px;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border: 3px solid rgb(223, 210, 210);
+    border-radius: 5px;
+    box-shadow: -1px 1.5px 30px rgb(188, 187, 187);
+    background-color: rgb(192, 145, 145);
+}
+
+.inactive {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px;
+    width: 330px;
+    height: 480px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    border-radius: 5px;
+    background-color: rgb(133, 84, 84);
+}
+
+.player {
+    margin-top: 15px;
+    color: black;
+    font-size: 40px;
+    justify-content: space-between;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.sbox {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    text-align: center;
+    background-image: linear-gradient(120deg, rgb(90, 33, 33), rgb(97, 55, 97));
+    opacity: 88%;
+    box-sizing: border-box;
+    border-radius: 6px;
+    margin-bottom: 36px;
+    padding: 15px;
+}
+
+.crnthead {
+    flex-grow: 3;
+}
+
+.crntsc {
+
+    flex-grow: 2;
+}
+
+.score {
+    color: rgb(90, 33, 33);
+    flex-grow: 1;
+    font-size: 42px;
+}
+
+.btns {
+    z-index: 10;
+    box-sizing: border-box;
+    padding: 10px;
+    width: 560px;
+    height: 370px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.disp {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    border-radius: 13px;
+    background-color: white;
+    opacity: 80%;
+    padding: 6px;
+    box-shadow: 1px 1px 3px black;
+    z-index: 12;
+}
+
+img {
+    z-index: 13;
+    padding: 0px;
+    margin: 0px;
+    width: 60px;
+    height: 60px;
+    box-shadow: -1px 1.5px 230px rgb(188, 187, 187);
+    border-radius: 8.7px;
+}
